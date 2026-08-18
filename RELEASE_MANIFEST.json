@@ -1,0 +1,113 @@
+{
+    "schema":  "digitalme.release-manifest.v1",
+    "version":  "1.0.0",
+    "artifact":  "DigitalMe-Chrome-v1.0.0.zip",
+    "sha256":  "4dbcafc7849e8faf7b46c086693c37dee27c52539396fc46099a09c371d4b74c",
+    "files":  [
+                  {
+                      "path":  "manifest.json",
+                      "sha256":  "845b8be0bdf40d7d70d3b96c927d87abe5a45096a1a4f88edc87f5c2e0bf5bf4",
+                      "size":  1390
+                  },
+                  {
+                      "path":  "service-worker.js",
+                      "sha256":  "841aa94c90972bd4436762396092f88b4232e024c537f7342fbdee6f5c0f946e",
+                      "size":  6838
+                  },
+                  {
+                      "path":  "sync-core.js",
+                      "sha256":  "f3a6e02aefc56fb913e2ec5e6627b6e5c4d528799072692e84dc3e914082b332",
+                      "size":  13404
+                  },
+                  {
+                      "path":  "content.js",
+                      "sha256":  "cb08c48fc31c77ce8e4f5f852e47707465abaeb5565c0621e45fa54417a12e04",
+                      "size":  4891
+                  },
+                  {
+                      "path":  "kimi-draft.js",
+                      "sha256":  "d8e1de78fcedc640e41f1963f8423414389e3ee17942ac7b33d9c3f5f1688137",
+                      "size":  2761
+                  },
+                  {
+                      "path":  "memory-center-core.js",
+                      "sha256":  "1989ce35a35836f87390a7851c75e5b49b3664bb801202a7315a0d62c0a606e9",
+                      "size":  14614
+                  },
+                  {
+                      "path":  "memory-sync-core.js",
+                      "sha256":  "84fefc22763f2fad31ece17bcdedbbf56f1ab072202bcfb78b293de5334da211",
+                      "size":  7973
+                  },
+                  {
+                      "path":  "asset-store.js",
+                      "sha256":  "05f5d33543e093c6f9f55db2ab2b376c3374270089d816a8ae15048524b97422",
+                      "size":  10677
+                  },
+                  {
+                      "path":  "asset-summary.js",
+                      "sha256":  "4d2a81ddfdf432250513e492f6e9c21ebda4953623de6613151ebfef7f8d6d2f",
+                      "size":  905
+                  },
+                  {
+                      "path":  "assets.html",
+                      "sha256":  "a2150f0e11f6c6960011d8dfe5f263944998a3dd1fdfd708b70bf54a7dd11cd3",
+                      "size":  2650
+                  },
+                  {
+                      "path":  "assets.css",
+                      "sha256":  "280f8f0f62d241601a417d2f69361dfd454d9d756c7e1afaf70a6e9ea9ba4429",
+                      "size":  6331
+                  },
+                  {
+                      "path":  "assets.js",
+                      "sha256":  "85697d88c76c7c953a5f82cc294b909750f907793b337c5bb20d76ca45beb404",
+                      "size":  6636
+                  },
+                  {
+                      "path":  "popup.html",
+                      "sha256":  "65dcc178f6a18ada506c864b668eee7e604aa25641caf417c79452f2cf27d79b",
+                      "size":  2068
+                  },
+                  {
+                      "path":  "popup.js",
+                      "sha256":  "0b0f3d891e3ebb36dc8ee28f44e901be589e6a9e9a7f8a5902a893025acb98fe",
+                      "size":  1786
+                  },
+                  {
+                      "path":  "icon-16.png",
+                      "sha256":  "a8bd5892bbd2411a1897d97cbb6c32980ce576aa1edc6e5d0f35247c393dbdd8",
+                      "size":  425
+                  },
+                  {
+                      "path":  "icon-32.png",
+                      "sha256":  "89114f4c09b47b3ddb2a1e38fa2f47054b417baa971c99dd36600342a4bf351d",
+                      "size":  970
+                  },
+                  {
+                      "path":  "icon-48.png",
+                      "sha256":  "06b803c4866e52017f012d5b50d5757ecc895e4a3425c5d6251bcee7d900d906",
+                      "size":  1327
+                  },
+                  {
+                      "path":  "icon-128.png",
+                      "sha256":  "25a61a3f722c3cdf98166c5de33f46f2c14a6b307e98567bb0a9e8455c64b484",
+                      "size":  3302
+                  },
+                  {
+                      "path":  "INSTALL.txt",
+                      "sha256":  "10c1fbfb916d8d128add3e8a6d2a9a88000dfb2d41e203de139740a94b87d969",
+                      "size":  844
+                  },
+                  {
+                      "path":  "LICENSE.txt",
+                      "sha256":  "8070c320e2c1248bc32e9de07f88d66c2edc12bff55838a4ae6265b88a04db06",
+                      "size":  537
+                  },
+                  {
+                      "path":  "PRIVACY.txt",
+                      "sha256":  "38e2a472b02f90c22de87039bf9116ed0d4caad623f6c4eb786f4fcf2b06f584",
+                      "size":  1019
+                  }
+              ]
+}
