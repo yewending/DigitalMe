@@ -16,7 +16,7 @@ DigitalMe does not collect on install, browser startup, or refresh. V1 does not 
 ## Install
 
 1. Download `DigitalMe-Chrome-v1.0.0.zip` and its `.sha256` file from Releases.
-2. Verify the SHA-256: `4dbcafc7849e8faf7b46c086693c37dee27c52539396fc46099a09c371d4b74c`.
+2. Verify the SHA-256: `a36e5e257f0a54dc9d6e757043e304f3f7011ac2dbad32ca737b15aa06c80035`.
 3. Extract the ZIP.
 4. Open `chrome://extensions`, enable Developer mode, and load the extracted directory.
 5. Expected fixed extension ID: `ifjdlhfbkbbegkelhhgmaekmpmjnpdia`.

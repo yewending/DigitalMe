@@ -2,7 +2,7 @@
     "schema":  "digitalme.release-manifest.v1",
     "version":  "1.0.0",
     "artifact":  "DigitalMe-Chrome-v1.0.0.zip",
-    "sha256":  "4dbcafc7849e8faf7b46c086693c37dee27c52539396fc46099a09c371d4b74c",
+    "sha256":  "a36e5e257f0a54dc9d6e757043e304f3f7011ac2dbad32ca737b15aa06c80035",
     "files":  [
                   {
                       "path":  "manifest.json",
@@ -21,8 +21,8 @@
                   },
                   {
                       "path":  "content.js",
-                      "sha256":  "cb08c48fc31c77ce8e4f5f852e47707465abaeb5565c0621e45fa54417a12e04",
-                      "size":  4891
+                      "sha256":  "2cc9c9bd25490a0af5319b3d2c5750f6d1bbd64b0e815ae32ecb9e4a41a00a21",
+                      "size":  4810
                   },
                   {
                       "path":  "kimi-draft.js",
