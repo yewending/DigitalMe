@@ -2,7 +2,7 @@
     "schema":  "digitalme.release-manifest.v1",
     "version":  "1.0.0",
     "artifact":  "DigitalMe-Chrome-v1.0.0.zip",
-    "sha256":  "a36e5e257f0a54dc9d6e757043e304f3f7011ac2dbad32ca737b15aa06c80035",
+    "sha256":  "e7b15b1f3f8be39d6f397bcca0589ccaeb5f7e216c840a677eac06857a897b50",
     "files":  [
                   {
                       "path":  "manifest.json",
@@ -96,8 +96,8 @@
                   },
                   {
                       "path":  "INSTALL.txt",
-                      "sha256":  "10c1fbfb916d8d128add3e8a6d2a9a88000dfb2d41e203de139740a94b87d969",
-                      "size":  844
+                      "sha256":  "863b164197caaeec071a559df44b10ff759b7731900c77c9569ef38e6abf302b",
+                      "size":  1296
                   },
                   {
                       "path":  "LICENSE.txt",
